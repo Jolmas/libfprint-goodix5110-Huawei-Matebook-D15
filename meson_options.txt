@@ -1,0 +1,8 @@
+option('drivers',
+       description: 'Drivers to integrate (only goodixtls511 is present in this minimal tree)',
+       type: 'string',
+       value: 'goodixtls511')
+option('goodixtls',
+       description: 'Enable Goodix TLS sensor support (goodixtls511); requires OpenSSL and GnuTLS >= 3.6.0',
+       type: 'feature',
+       value: 'enabled')
