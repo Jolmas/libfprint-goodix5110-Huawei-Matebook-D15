@@ -36,13 +36,3 @@ fprintd-verify $USER
  Estado verificado en esta máquina: `Goodix TLS Fingerprint Sensor 511`,
  enroll correcto (6 × `enroll-stage-passed` + `enroll-completed`) y
  `verify-match`. PAM con `pam_fprintd.so` activo en `/etc/pam.d/common-auth`.
-
-## Subir a GitHub
-
-El repositorio tiene **97 archivos** (por debajo del límite de 100 del
-uploader web de GitHub). Antes de subirlo, comprueba que no existe el
-directorio `build/` generado por `build.sh`: está ignorado por `.gitignore`
-pero no debe incluirse en la subida.
-
-El remoto `origin` apunta al proyecto upstream (`buxel/libfprint`); cambia
-el remoto a tu propio repositorio antes de hacer `git push`.
